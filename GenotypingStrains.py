@@ -561,7 +561,9 @@ remainingStrains = list(sampleFrequency.keys())
 
 if (len(remainingStrains) == 0):
 	print("All strains are removed!!!\nNo strains are printed\n")
+	print("Strain1 Ns %s\tProportion %.3f\tThreshold %s\n"%(globalDepthN_Strain1Count,(globalDepthN_Strain1Count / totalRefLength),globalNProportion))
 	ErrorLogger.write("All strains are removed!!!\nNo strains are printed\n")
+	ErrorLogger.write("Strain1 Ns %s\tProportion %s\tThreshold %s\n")
 	sys.exit("Revise threshold and genotype again")
 elif (len(remainingStrains) == 1):
 	#I can just keep it strain1 but just in case something is wrong and order is still reversed for when I increase to 4 strains
